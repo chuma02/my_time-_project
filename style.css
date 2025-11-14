@@ -1,0 +1,168 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.card{
+    width: 90%;
+    max-width: 1000px;
+    padding: 30px 20px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+    border-radius: 15px;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+}
+
+.clock_naija, .clock_malay, .clock_uk{
+    flex: 1;
+    min-width: 200px;
+    margin: 10px;
+    font-family: 'Arial', sans-serif;
+    border: 2px solid #667eea;
+    padding: 25px 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    font-size: 28px;
+    color: #fff;
+    text-align: center;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Nigeria Flag Colors: Green-White-Green */
+.clock_naija {
+    background: linear-gradient(135deg, #008751 0%, #FFFFFF 50%, #008751 100%);
+    color: #333;
+}
+
+/* Malaysia Flag Colors: Blue-Yellow with Crescent */
+.clock_malay {
+    background: linear-gradient(135deg, #0052CC 0%, #FFD700 50%, #0052CC 100%);
+    color: #fff;
+}
+
+/* UK Flag Colors: Union Jack Blue-Red-White */
+.clock_uk {
+    background: linear-gradient(135deg, #012169 0%, #E4003B 50%, #FFFFFF 100%);
+    color: #012169;
+}
+
+.flag-container {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 60px;
+    opacity: 0.15;
+    z-index: 0;
+}
+
+.clock_naija h1, .clock_malay h1, .clock_uk h1{
+    font-size: 18px;
+    margin-bottom: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    position: relative;
+    z-index: 1;
+}
+
+.clock_naija h1 {
+    color: #008751;
+}
+
+.clock_malay h1 {
+    color: #0052CC;
+}
+
+.clock_uk h1 {
+    color: #012169;
+}
+
+span{
+    font-weight: bold;
+    font-size: 32px;
+    position: relative;
+    z-index: 1;
+}
+
+.clock_naija:hover, .clock_malay:hover, .clock_uk:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+/* Tablet screens */
+@media (max-width: 768px) {
+    .card{
+        flex-direction: column;
+        padding: 20px 15px;
+        gap: 15px;
+    }
+    
+    .clock_naija, .clock_malay, .clock_uk{
+        width: 100%;
+        min-width: unset;
+        font-size: 24px;
+        padding: 20px 10px;
+    }
+    
+    .flag-container {
+        font-size: 45px;
+    }
+    
+    span{
+        font-size: 28px;
+    }
+    
+    .clock_naija h1, .clock_malay h1, .clock_uk h1{
+        font-size: 16px;
+    }
+}
+
+/* Mobile screens */
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+    
+    .card{
+        padding: 15px 10px;
+        gap: 10px;
+    }
+    
+    .clock_naija, .clock_malay, .clock_uk{
+        font-size: 20px;
+        padding: 15px 8px;
+        border: 1.5px solid #667eea;
+        margin: 5px 0;
+    }
+    
+    .flag-container {
+        font-size: 35px;
+    }
+    
+    span{
+        font-size: 24px;
+    }
+    
+    .clock_naija h1, .clock_malay h1, .clock_uk h1{
+        font-size: 14px;
+        margin-bottom: 8px;
+    }
+}
